@@ -13,6 +13,6 @@
     "prosemirror-state": "^1.4.4",
     "prosemirror-tables": "^1.8.5",
     "prosemirror-transform": "^1.12.7",
-    "prosemirror-view": "^1.43.1"
+    "prosemirror-view": "^1.44.0"
   }
 }
