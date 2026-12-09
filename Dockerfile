@@ -16,7 +16,7 @@ ARG RUNNER_IMAGE="docker.io/debian:${DEBIAN_VERSION}"
 
 # d2 renders the diagram blocks; Dependabot updates the tag and digest, and CI
 # installs the same version for the tests.
-FROM docker.io/d2lang/d2:v0.9.0@sha256:0f9237e0213338415de5ef7436c92450ddd04e0e6e7df2db3f41387322df97b9 AS d2
+FROM docker.io/d2lang/d2:v0.10.1@sha256:2fab3bef7fadc0f6ae56ded6ec2fac23ababdbacea5178d804af5c340a354daf AS d2
 
 # chroma highlights the code blocks. Dependabot cannot update it: bump the
 # version and the checksum (from chroma-<version>-checksums.txt of the
